@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">pr21_Shlenenko</string>
+    <string name="hint_name">Имя</string>
+    <string name="hint_year">Год</string>
+    <string name="btn_save">Сохранить</string>
+    <string name="btn_delete">Удалить</string>
+    <string name="add">Добавить пользователя</string>
 </resources>
